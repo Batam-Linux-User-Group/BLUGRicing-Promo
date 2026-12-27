@@ -1,0 +1,262 @@
+{
+  "project": "BLUGRicing-Promo",
+  "phase": "phase-2-acquisition",
+  "upstreamRepo": "/home/modomkuy/Clone/blugricing",
+  "upstreamCommit": "b48c8fc",
+  "assets": {
+    "branding": [
+      {
+        "id": "blug-logo-svg",
+        "path": "public/assets/branding/blug_logo_hitam_putih.svg",
+        "source": "/home/modomkuy/Pictures/BLUG-Showcase/blug_logo_hitam_putih.svg",
+        "type": "image/svg+xml",
+        "status": "acquired"
+      },
+      {
+        "id": "blug-logo-png",
+        "path": "public/assets/branding/blug_logo_hitam_putih.png",
+        "source": "/home/modomkuy/Pictures/BLUG-Showcase/blug_logo_hitam_putih.png",
+        "resolution": "1500x1387",
+        "type": "image/png",
+        "status": "acquired"
+      },
+      {
+        "id": "repo-banner",
+        "path": "public/assets/branding/banner.png",
+        "source": "/home/modomkuy/Clone/blugricing/.github/banner.png",
+        "resolution": "2818x1655",
+        "type": "image/png",
+        "status": "acquired"
+      },
+      {
+        "id": "slowy-logo-svg",
+        "path": "public/assets/branding/warga_slowy_logo.svg",
+        "source": "/home/modomkuy/Clone/blugricing/quickshell/slowy/assets/warga_slowy_logo.svg",
+        "type": "image/svg+xml",
+        "status": "acquired"
+      },
+      {
+        "id": "slowy-logo-png",
+        "path": "public/assets/branding/warga_slowy_logo.png",
+        "source": "/home/modomkuy/Clone/blugricing/quickshell/slowy/assets/warga_slowy_logo.png",
+        "resolution": "1500x1387",
+        "type": "image/png",
+        "status": "acquired"
+      },
+      {
+        "id": "icon-start",
+        "path": "public/assets/branding/icon_start.png",
+        "source": "/home/modomkuy/Clone/blugricing/quickshell/slowy/assets/icon_start.png",
+        "resolution": "1500x1387",
+        "type": "image/png",
+        "status": "acquired"
+      }
+    ],
+    "fonts": [
+      {
+        "id": "doto-variable",
+        "path": "public/assets/fonts/Doto[ROND,wght].ttf",
+        "license": "SIL OFL 1.1",
+        "status": "acquired"
+      },
+      {
+        "id": "space-grotesk",
+        "paths": [
+          "public/assets/fonts/SpaceGrotesk-Light.otf",
+          "public/assets/fonts/SpaceGrotesk-Regular.otf",
+          "public/assets/fonts/SpaceGrotesk-Medium.otf",
+          "public/assets/fonts/SpaceGrotesk-SemiBold.otf",
+          "public/assets/fonts/SpaceGrotesk-Bold.otf"
+        ],
+        "license": "SIL OFL 1.1",
+        "status": "acquired"
+      },
+      {
+        "id": "space-mono",
+        "paths": [
+          "public/assets/fonts/SpaceMono-Regular.ttf",
+          "public/assets/fonts/SpaceMono-Bold.ttf"
+        ],
+        "license": "SIL OFL 1.1",
+        "status": "acquired"
+      }
+    ],
+    "wallpapers": [
+      {
+        "id": "blug-minimal-everblush",
+        "path": "public/assets/wallpapers/blug-minimal-everblush.png",
+        "resolution": "1920x1080",
+        "origin": "original-local-generated",
+        "status": "acquired"
+      }
+    ],
+    "audio": [
+      {
+        "id": "voltaic-blug-75s",
+        "path": "public/assets/audio/voltaic-blug-75s.mp3",
+        "sourceCandidate": "public/assets/audio/candidates/03-voltaic.mp3",
+        "author": "Kevin MacLeod (incompetech.com)",
+        "durationSec": 75.0,
+        "bpm": 120,
+        "license": "CC-BY 4.0",
+        "attribution": "\"Voltaic\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+        "modifications": "Bar-aligned 75s edit (10-48.03s, 130-154.03s, 180-193s) with 30ms crossfades, 0.35s fade-in, 0.8s tail fade-out, loudnorm I=-16 LUFS / TP=-1.5 dB.",
+        "status": "active-soundtrack"
+      },
+      {
+        "id": "blug-launch-soundtrack",
+        "path": "public/assets/audio/blug-launch-soundtrack.mp3",
+        "durationSec": 75.0,
+        "bpm": 120,
+        "license": "original-local-dsp",
+        "temporary": false,
+        "status": "backup-preserved"
+      },
+      {
+        "id": "candidate-01-long-time-coming",
+        "path": "public/assets/audio/candidates/01-long-time-coming.mp3",
+        "previewPath": "out/previews/audio-candidates/preview-01-long-time-coming-25s.mp4",
+        "author": "Kevin MacLeod (incompetech.com)",
+        "durationSec": 274.301,
+        "bpm": 120,
+        "license": "CC-BY 4.0",
+        "status": "pending-user-review"
+      },
+      {
+        "id": "candidate-02-chill",
+        "path": "public/assets/audio/candidates/02-chill.mp3",
+        "previewPath": "out/previews/audio-candidates/preview-02-chill-25s.mp4",
+        "author": "Kevin MacLeod (incompetech.com)",
+        "durationSec": 230.5,
+        "bpm": 120,
+        "license": "CC-BY 4.0",
+        "status": "pending-user-review"
+      },
+      {
+        "id": "candidate-03-voltaic",
+        "path": "public/assets/audio/candidates/03-voltaic.mp3",
+        "previewPath": "out/previews/audio-candidates/preview-03-voltaic-25s.mp4",
+        "author": "Kevin MacLeod (incompetech.com)",
+        "durationSec": 196.0,
+        "bpm": 120,
+        "license": "CC-BY 4.0",
+        "status": "pending-user-review"
+      },
+      {
+        "id": "sfx-ui-click",
+        "path": "public/assets/sfx/ui-click.wav",
+        "durationSec": 0.12,
+        "license": "original-local-dsp",
+        "status": "acquired"
+      },
+      {
+        "id": "sfx-transition-whoosh",
+        "path": "public/assets/sfx/transition-whoosh.wav",
+        "durationSec": 0.45,
+        "license": "original-local-dsp",
+        "status": "acquired"
+      },
+      {
+        "id": "temp-120bpm-placeholder",
+        "path": "public/assets/audio/temp_120bpm_placeholder.mp3",
+        "durationSec": 75.0,
+        "bpm": 120,
+        "temporary": true,
+        "status": "superseded"
+      }
+    ],
+    "footage": [
+      {
+        "id": "shot-01-v3",
+        "rawPath": "public/assets/footage/raw/shot-01-v3.mkv",
+        "processedPath": "public/assets/footage/processed/shot-01-v3.mp4",
+        "contactSheet": "out/audit/v3-shot-01-0.5s.png",
+        "resolution": "1920x1080",
+        "durationSec": 12.25,
+        "status": "approved-active-native-kitty"
+      },
+      {
+        "id": "shot-02-v3",
+        "rawPath": "public/assets/footage/raw/shot-02-v3.mkv",
+        "processedPath": "public/assets/footage/processed/shot-02-v3.mp4",
+        "contactSheet": "out/audit/v3-shot-02-0.5s.png",
+        "resolution": "1920x1080",
+        "durationSec": 13.15,
+        "status": "approved-active-native-kitty"
+      },
+      {
+        "id": "shot-04-v2",
+        "rawPath": "public/assets/footage/raw/shot-04-v2.mkv",
+        "processedPath": "public/assets/footage/processed/shot-04-v2.mp4",
+        "contactSheet": "out/audit/v2-shot-04-0.5s.png",
+        "resolution": "1920x1080",
+        "durationSec": 22.77,
+        "status": "approved-active"
+      },
+      {
+        "id": "shot-05-v3",
+        "rawPath": "public/assets/footage/raw/shot-05-v3.mkv",
+        "processedPath": "public/assets/footage/processed/shot-05-v3.mp4",
+        "contactSheet": "out/audit/v3-shot-05-0.5s.png",
+        "resolution": "1920x1080",
+        "durationSec": 14.93,
+        "status": "approved-active-native-kitty"
+      },
+      {
+        "id": "shot-01-home-launcher",
+        "rawPath": "public/assets/footage/raw/shot-01-home-launcher.mkv",
+        "processedPath": "public/assets/footage/processed/shot-01-home-launcher.mp4",
+        "contactSheet": "public/assets/footage/processed/shot-01-contact-sheet.png",
+        "resolution": "1920x1080",
+        "actualFps": 60.001,
+        "durationSec": 22.133,
+        "frames": 1329,
+        "status": "approved"
+      },
+      {
+        "id": "shot-02-workspaces",
+        "rawPath": "public/assets/footage/raw/shot-02-workspaces.mkv",
+        "processedPath": "public/assets/footage/processed/shot-02-workspaces.mp4",
+        "contactSheet": "public/assets/footage/processed/shot-02-contact-sheet.png",
+        "resolution": "1920x1080",
+        "actualFps": 60.001,
+        "durationSec": 23.733,
+        "frames": 1425,
+        "status": "approved-trim-tail"
+      },
+      {
+        "id": "shot-03-quickshell",
+        "rawPath": "public/assets/footage/raw/shot-03-quickshell.mkv",
+        "processedPath": "public/assets/footage/processed/shot-03-quickshell.mp4",
+        "contactSheet": "public/assets/footage/processed/shot-03-contact-sheet.png",
+        "resolution": "1920x1080",
+        "actualFps": 59.999,
+        "durationSec": 25.967,
+        "frames": 1559,
+        "status": "approved"
+      },
+      {
+        "id": "shot-04-themes-wall",
+        "rawPath": "public/assets/footage/raw/shot-04-themes-wall.mkv",
+        "processedPath": "public/assets/footage/processed/shot-04-themes-wall.mp4",
+        "contactSheet": "public/assets/footage/processed/shot-04-contact-sheet.png",
+        "resolution": "1920x1080",
+        "actualFps": 60.0,
+        "durationSec": 21.35,
+        "frames": 1282,
+        "status": "approved"
+      },
+      {
+        "id": "shot-05-terminal",
+        "rawPath": "public/assets/footage/raw/shot-05-terminal.mkv",
+        "processedPath": "public/assets/footage/processed/shot-05-terminal.mp4",
+        "contactSheet": "public/assets/footage/processed/shot-05-contact-sheet.png",
+        "resolution": "1920x1080",
+        "actualFps": 60.001,
+        "durationSec": 22.133,
+        "frames": 1329,
+        "status": "approved"
+      }
+    ]
+  }
+}

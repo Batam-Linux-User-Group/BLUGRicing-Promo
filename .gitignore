@@ -5,3 +5,19 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Dependencies
+node_modules/
+
+# Build and render outputs
+dist/
+build/
+out/
+.cache/
+*.mp4
+*.webm
+
+# Environment
+.env
+.env.*
+!.env.example
